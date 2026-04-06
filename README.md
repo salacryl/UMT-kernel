@@ -1,5 +1,7 @@
 # UMT — Ursus maritimus Tyrannus Kernel
 
+“The reasonable man adapts himself to the world: the unreasonable one persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man.” - George Bernard Shaw
+
 A bare-metal RISC-V S-Mode kernel written in Rust.  
 No scheduler. No OS abstractions. Deterministic by construction.
 
