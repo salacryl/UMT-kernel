@@ -1,0 +1,35 @@
+[package]
+name = "hello_riscv"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["trap-handling", "paging", "fault-recovery", "fs", "cubs", "metrics", "mem", "gpio-spi", "flight"]
+trap-handling = []
+paging = []
+fault-recovery = []
+fs = []
+cubs = ["fs"]
+metrics = []
+mem = []
+# gpio-spi: Bit-Bang SPI Treiber + Gazebo-Bridge
+gpio-spi = []
+# qemu-uart: Aktiviert direkten NS16550A UART-RX (nötig für Gazebo-Bridge in QEMU)
+# Für VisionFive2: dieses Feature NICHT aktivieren (4-byte Register-Stride dort)
+qemu-uart = ["gpio-spi"]
+# flight: Multi-Hart Flugcomputer (shared memory, PID, state machine)
+# Benötigt gpio-spi für UART-RX (sensor_hart) und UART-TX (actuator_hart)
+flight = ["gpio-spi"]
+# load-demo: Hart 1 runs continuous telemetry/logging/Prometheus simulation
+# to demonstrate that Hart-0 loop frequency is unaffected by concurrent load.
+load-demo = ["metrics"]
+
+[dependencies]
+libm = { version = "0.2", default-features = false }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+

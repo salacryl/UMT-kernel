@@ -1,0 +1,35 @@
+# Build output
+target/
+
+# Large binary artifacts
+vf2-boot.img
+UMT.zip
+
+# Runtime logs
+logs/
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+CLAUDE.md
+.claude_settings
+claude.json
+
+# Old Gazebo-based demo scripts (replaced by tools/slap_sim.py)
+run-slap-demo.sh
+start-gazebo-sim.sh
+
+# Private notes
+Anleitungen/

@@ -1,0 +1,7 @@
+Hallo vom UMT Filesystem!
+
+Dieser Text wurde von hello-cub gelesen —
+einem kooperativen Ausfuehrungseinheit (Cub)
+die beim ersten Main-Loop-Tick laeuft.
+
+UMT laeuft auf RISC-V in S-Mode.

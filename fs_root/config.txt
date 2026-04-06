@@ -1,0 +1,5 @@
+version=0.1
+arch=riscv64
+mode=s-mode
+paging=sv39
+fault-recovery=enabled
