@@ -63,6 +63,10 @@ A 30 N × 100 ms lateral slap is applied in flight. The PD controller recovers w
 - ✓ Running on VisionFive2 real hardware (Sv39, 16/16 self-tests)
 - → Hardware drone prototype: coming soon
 ---
+## Simulation:
+![preview](https://github.com/user-attachments/assets/da1ebd13-3afc-49d0-8dea-87eb9150c5dd)
+![preview](https://github.com/user-attachments/assets/0ea6e75b-a2bc-4b3d-b75d-05c4df456762)
+![preview](https://github.com/user-attachments/assets/e31b14f2-3eb2-430f-a6e0-acc10a94fda7)
 
 ## Dependencies
 
